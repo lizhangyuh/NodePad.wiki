@@ -8,9 +8,9 @@ NodePad使用EJS模板引擎，EJS是一个JavaScript模板库，用来从JSON�
 
 ## 目录结构 ##
 
-主题文件夹存放位置：/public/themes/,主题文件夹名字以JLT_开头，主题文件夹拷贝到指定目录下后可到控制台设置，控制台会自动加载，选择主题后保存生效， 无需重新部署项目。
+主题文件夹存放位置：`/public/themes/`,主题文件夹名字以`JLT_`开头，主题文件夹拷贝到指定目录下后可到控制台设置，控制台会自动加载，选择主题后保存生效， 无需重新部署项目。
 
-NodePad默认主题为：JLT_JerryLee_1.0。开发主题时请参照默认主题开发，主题文件夹内包 括css、javascript、font以及ejs文件。结构如下：
+NodePad默认主题为：`JLT_JerryLee_1.0`。开发主题时请参照默认主题开发，主题文件夹内包 括css、javascript、font以及ejs文件。结构如下：
   
 ![主题目录结构](http://geekwallwordpress.b0.upaiyun.com./2014/11/Cfakepath主题目录结构201411051305.jpg)
 
@@ -34,7 +34,7 @@ NodePad默认主题为：JLT_JerryLee_1.0。开发主题时请参照默认主题
 
 我们用`<%= %>`把变量包起来，当我们访问这个页面的时候变量自然会被解析出来。
 
-另外，当我们在这里把“=”换成“-”时，变量的内容如果是HTML代码的话，HTML将被解析出来，相反，使用“=”则不会按照HTML解析，而是被作为字符串。比如变量html的值是“<span>hello</span>”，那么`<%= html%>`显示的是“<span>hello</span>”，而`<%- html%>`显示的是“hello”。
+另外，当我们在这里把“=”换成“-”时，变量的内容如果是HTML代码的话，HTML将被解析出来，相反，使用“=”则不会按照HTML解析，而是被作为字符串。比如变量html的值是“<span>hello</span>”，那么`<%= html%>`显示的是`<span>hello</span>`，而`<%- html%>`显示的是`hello`。
 
 更深一步，ejs的语法和js基本一致，只是代码段需要使用`<% %>`包起来，比如下面的循环语句：
 
