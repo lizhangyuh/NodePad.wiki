@@ -89,7 +89,7 @@ achieves.ejs（文章归档页面）:
          "isFirst":是否在第一页(boolean),
          "isLast":是否在最后一页(boolean),
          "posts"(数组):[{
-	        "title" : 文章标题,
+                "title" : 文章标题,
                 "author":作者,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
@@ -121,7 +121,7 @@ blog.ejs（博客文章列表）:
          "isFirst":是否在第一页(boolean),
          "isLast":是否在最后一页(boolean),
          "posts"(数组):[{
-	        "title" : 文章标题,
+                "title" : 文章标题,
                 "author":作者,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
@@ -199,7 +199,7 @@ tags.ejs（标签页面）:
          "isFirst":是否在第一页(boolean),
          "isLast":是否在最后一页(boolean),
          "posts"(数组):[{
-	        "title" : 文章标题,
+                "title" : 文章标题,
                 "author":作者,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
