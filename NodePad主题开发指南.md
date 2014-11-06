@@ -4,7 +4,7 @@ NodePad是基于`express`和`mongoose`的node.js开源博客框架，提供可�
 
 ## 技术说明（可略过） ##
 
-NodePad使用EJS模板引擎，EJS是一个JavaScript模板库，用来从JSON数据中生成HTML字符串。EJS会带给你明确、维护性良好的HTML代码结构，是我们集中注意力在HTML和CSS上，这有利于我们自定义主题的开发。有关EJS的使用，下面会详细解说，你也可以到EJS[官网](http://www.embeddedjs.com/)了解如何使用。
+NodePad使用EJS模板引擎，EJS是一个JavaScript模板库，用来从JSON数据中生成HTML字符串。EJS会带给你明确、维护性良好的HTML代码结构，使我们集中注意力在HTML和CSS上，这有利于我们自定义主题的开发。有关EJS的使用，下面会详细解说，你也可以到EJS[官网](http://www.embeddedjs.com/)了解如何使用。
 
 ## 目录结构 ##
 
