@@ -261,4 +261,4 @@ post.ejs(评论模块):
 最后，如果还有什么疑问和建议欢迎反馈：
 
 E-mail：**lizhangyuh@gmail.com**  
-NodePad交流群：**391403598**。
+NodePad交流群：**391403598**
