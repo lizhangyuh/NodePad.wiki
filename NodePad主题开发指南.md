@@ -8,9 +8,9 @@ NodePad使用EJS模板引擎，EJS是一个JavaScript模板库，用来从JSON�
 
 ## 目录结构 ##
 
-主题文件夹存放位置：`/public/themes/`,主题文件夹名字以`JLT_`开头，主题文件夹拷贝到指定目录下后可到控制台设置，控制台会自动加载，选择主题后保存生效， 无需重新部署项目。
+主题文件夹存放位置：`/public/themes/`,主题文件夹名字以`NPT_`开头，主题文件夹拷贝到指定目录下后可到控制台设置，控制台会自动加载，选择主题后保存生效， 无需重新部署项目。
 
-NodePad默认主题为：`JLT_JerryLee_1.0`。开发主题时请参照默认主题开发，主题文件夹内包 括css、javascript、font以及ejs文件。结构如下：
+NodePad默认主题为：`NPT_JerryLee_1.0`。开发主题时请参照默认主题开发，主题文件夹内包 括css、javascript、font以及ejs文件。结构如下：
   
 ![主题目录结构](http://geekwallwordpress.b0.upaiyun.com./2014/11/Cfakepath主题目录结构201411051305.jpg)
 
@@ -58,6 +58,7 @@ if语句使用也类似，这里不多赘述，可以通过阅读默认主题代
 	    "settings":{
 		    "starttime" : 博客创建时间，型如"2014-11-5 1:15",
 		    "blogname" : 博客名称,
+		    "subtitle" : 博客副标题,
 		    "intro" : 博客简介,
 		    "theme" : 当前使用主题，型如"JLT_JerryLee_1.0",
 		    "limit" : 博客页面显示文章数
@@ -90,6 +91,8 @@ achieves.ejs（文章归档页面）:
          "isLast":是否在最后一页(boolean),
          "posts"(数组):[{
                 "title" : 文章标题,
+                "post" : 文章正文（HTML格式）,
+                "textpost" : 文章正文（纯文本）,
                 "author":作者,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
@@ -106,8 +109,7 @@ achieves.ejs（文章归档页面）:
                 "time" : {
 		        "date" : 发布时间戳时间戳,
 		        "minute" : 发布时间，形如"2014-11-5 22:35"
-	        },
-	        "post" : 文章正文
+	        }
          }]
     }
 
@@ -123,6 +125,8 @@ blog.ejs（博客文章列表）:
          "posts"(数组):[{
                 "title" : 文章标题,
                 "author":作者,
+                "post" : 文章正文（HTML格式）,
+                "textpost" : 文章正文（纯文本）,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
                 "comments"(数组):
@@ -138,8 +142,7 @@ blog.ejs（博客文章列表）:
                 "time" : {
 		        "date" : 发布时间戳时间戳,
 		        "minute" : 发布时间，形如"2014-11-5 22:35"
-	        },
-	        "post" : 文章正文
+	        }
          }]
     }
 
@@ -152,22 +155,10 @@ err.ejs（错误信息页面）:
 index.ejs（博客首页）:
 
     { 
-          /*只包含title、active、settings*/
-    }
-
-post.ejs（文章页面）:
-
-    {
-          "archiveTimes"：所有文章归档时间（数组）,
-          "author":{
-               "name":作者名称,
-               "weibo":微博地址,
-               "email":电子邮箱地址
-          },
-          "tags":所有标签,
-          "post":{
+         "post":{
                "title" : 文章标题,
                "author":作者,
+               "post" : 文章正文（HTML格式）,
                "archiveTime":文章归档时间，型如："Nov 2014",
                "tags":文章标签（数组）,
                "comments"(数组):
@@ -183,8 +174,41 @@ post.ejs（文章页面）:
                "time" : {
 	               "date" : 发布时间戳时间戳,
 	               "minute" : 发布时间，形如"2014-11-5 22:35"
+                }
+          }
+
+    }
+
+post.ejs（文章页面）:
+
+    {
+          "archiveTimes"：所有文章归档时间（数组）,
+          "author":{
+               "name":作者名称,
+               "weibo":微博地址,
+               "email":电子邮箱地址
+          },
+          "tags":所有标签,
+          "post":{
+               "title" : 文章标题,
+               "author":作者,
+               "post" : 文章正文（HTML格式）,
+               "archiveTime":文章归档时间，型如："Nov 2014",
+               "tags":文章标签（数组）,
+               "comments"(数组):
+                      [{
+                             "time" : 发表时间，型如"2014-11-5 23:24",
+                             "content":评论内容,
+                             "name":评论人昵称
+                      }],
+              "edittime" : {
+                      "date" : 修改时间戳时间戳,
+                      "minute" : 最后修改时间，形如"2014-11-5 22:35"
                 },
-                "post" : 文章正文
+               "time" : {
+	               "date" : 发布时间戳时间戳,
+	               "minute" : 发布时间，形如"2014-11-5 22:35"
+                }
           }
     }
 
@@ -201,6 +225,8 @@ tags.ejs（标签页面）:
          "posts"(数组):[{
                 "title" : 文章标题,
                 "author":作者,
+                "post" : 文章正文（HTML格式）,
+                "textpost" : 文章正文（纯文本）,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
                 "comments"(数组):
@@ -216,8 +242,7 @@ tags.ejs（标签页面）:
                 "time" : {
 		        "date" : 发布时间戳时间戳,
 		        "minute" : 发布时间，形如"2014-11-5 22:35"
-	        },
-	        "post" : 文章正文
+	        }
          }]
     }
 
