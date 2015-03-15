@@ -92,7 +92,7 @@ achieves.ejs（文章归档页面）:
          "posts"(数组):[{
                 "title" : 文章标题,
                 "post" : 文章正文（HTML格式）,
-                "textpost" : 文章正文摘要（纯文本，340字符）,
+                "textpost" : 文章正文（纯文本）,
                 "author":作者,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
@@ -127,7 +127,7 @@ blog.ejs（博客文章列表）:
                 "author":作者,
                 "post" : 文章正文（HTML格式）,
                 "firstimg" : 正文第一张图片（格式：src="...",没有则为null）,
-                "textpost" : 文章正文摘要（纯文本，340字符）,
+                "textpost" : 文章正文（纯文本）,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
                 "comments"(数组):
@@ -161,7 +161,7 @@ index.ejs（博客首页）:
                "title" : 文章标题,
                "author":作者,
                "post" : 文章正文（HTML格式）,
-               "textpost" : 文章正文摘要（纯文本，340字符）,
+               "textpost" : 文章正文（纯文本）,
                "archiveTime":文章归档时间，型如："Nov 2014",
                "tags":文章标签（数组）,
                "comments"(数组):
@@ -231,7 +231,7 @@ tags.ejs（标签页面）:
                 "title" : 文章标题,
                 "author":作者,
                 "post" : 文章正文（HTML格式）,
-                "textpost" : 文章正文摘要（纯文本，340字符）,
+                "textpost" : 文章正文（纯文本）,
                 "archiveTime":文章归档时间，型如："Nov 2014",
                 "tags":文章标签（数组）,
                 "comments"(数组):
